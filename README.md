@@ -15,7 +15,7 @@ I am a CSE student focused on mobile app development, software engineering, and 
 
 ### ⚡ Technical Interests & Skills
 *   **Languages:** Java, Dart, Python.
-*   **Frameworks & Tools:** Flutter.
+*   **Frameworks & Tools:** Flutter,VS Code.
 *   **Hardware Engineering:** Analyzing circuits, specifically transistor and diode characteristics.
 
 ### 📫 How to reach me
