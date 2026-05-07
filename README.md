@@ -19,7 +19,7 @@ I am a CSE student focused on mobile app development, software engineering, and 
 *   **Hardware Engineering:** Analyzing circuits, specifically transistor and diode characteristics.
 
 ### 📫 How to reach me
-*   **LinkedIn:** [Your LinkedIn Profile Link Here]
+*   **LinkedIn:** [(https://www.linkedin.com/in/md-shahariar-khan-356312392?utm_source=share_via&utm_content=profile&utm_medium=member_android)]
 *   **Professional Journey:** I recently began my professional app development journey and enjoy sharing my progress.
 
 ---
