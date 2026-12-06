@@ -1,4 +1,4 @@
-## Hi there, I'm Md Shahariar Khan Niru ! 👋
+## Hi there, I'm Md Shahariar Khan Niru !
 
 🌍 Based in Dhaka, Bangladesh | 💡 Passionate about building innovative solutions
 
@@ -27,7 +27,7 @@ Welcome to my GitHub profile! I'm a passionate software developer with a love fo
 ---
 
 
-### 🌟 Let's Connect!
+### Let's Connect!
 
 I'm always open to collaborating on interesting projects or discussing new ideas. Feel free to reach out to me!
 
