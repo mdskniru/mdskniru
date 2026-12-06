@@ -11,14 +11,15 @@ Welcome to my GitHub profile! I'm a passionate software developer with a love fo
 ### 🛠️ Technologies & Tools
 
 <p align="left">
-  <img src="https://githubusercontent.com" alt="html" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="css" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/>
   <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/>
   <img src="https://githubusercontent.com" alt="react" width="40" height="40"/>
   <img src="https://githubusercontent.com" alt="nodejs" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="Java" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="MySQL" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="git" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="php" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="java" width="40" height="40"/>
+  <img src="https://githubusercontent.com" alt="mysql" width="40" height="40"/>
+  <img src="https://vectorlogo.zone" alt="git" width="40" height="40"/>
 </p>
 
 ---
