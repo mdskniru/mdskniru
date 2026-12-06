@@ -26,9 +26,12 @@ Welcome to my GitHub profile! I'm a passionate software developer with a love fo
 
 ---
 
+
 ### 🌟 Let's Connect!
 
 I'm always open to collaborating on interesting projects or discussing new ideas. Feel free to reach out to me!
 
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/md-shahariar-khan-356312392/)
-[![Email](https://shields.io)](mailto:mdskniru@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/md-shahariar-khan-356312392/)
+
+[![Email](https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mdskniru@gmail.com)
+
