@@ -11,15 +11,17 @@ Welcome to my GitHub profile! I'm a passionate software developer with a love fo
 ### 🛠️ Technologies & Tools
 
 <p align="left">
-  <img src="https://githubusercontent.com" alt="html5" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="css3" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="javascript" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="react" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="nodejs" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="php" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="java" width="40" height="40"/>
-  <img src="https://githubusercontent.com" alt="mysql" width="40" height="40"/>
-  <img src="https://vectorlogo.zone" alt="git" width="40" height="40"/>
+  <img src="https://skillicons.dev/icons?i=html" alt="HTML5" width="40"/>
+  <img src="https://skillicons.dev/icons?i=css" alt="CSS3" width="40"/>
+  <img src="https://skillicons.dev/icons?i=js" alt="JavaScript" width="40"/>
+  <img src="https://skillicons.dev/icons?i=react" alt="React" width="40"/>
+  <img src="https://skillicons.dev/icons?i=nodejs" alt="Node.js" width="40"/>
+  <img src="https://skillicons.dev/icons?i=php" alt="PHP" width="40"/>
+  <img src="https://skillicons.dev/icons?i=java" alt="Java" width="40"/>
+  <img src="https://skillicons.dev/icons?i=mysql" alt="MySQL" width="40"/>
+  <img src="https://skillicons.dev/icons?i=git" alt="Git" width="40"/>
+  <img src="https://skillicons.dev/icons?i=github" alt="GitHub" width="40"/>
+  <img src="https://skillicons.dev/icons?i=vscode" alt="VS Code" width="40"/>
 </p>
 
 ---
